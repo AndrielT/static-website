@@ -1,0 +1,109 @@
+html{
+    font-size: 62.50%;
+}
+:root{
+   --font-size:2rem;
+   --font-weight: 900;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 20px;
+}
+.card{
+    width: 250px;
+    height: 300px;
+    border: 1px solid white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    text-align: center;
+    padding: 20px;
+    border-radius:10px ;
+    box-sizing: border-box;
+}
+.badge__card{
+    display: inline-block;
+    font-size: 1.5rem;
+    background-color: green;
+    border-radius: 8px;
+    padding:1px;
+    color: white;
+}
+.price__card{
+    display:block;
+    font-size: var(  --font-size);
+    font-weight:var(--font-weight);
+    margin-top: 15px;
+}
+.billing-cycle__card{
+    display: inline-block;
+    font-size:1rem;
+    margin-top:15px;
+    color:#666;
+}
+.description__card{
+    color: #666;
+    font-size: var(--font-size);
+}
+.body__card{
+    border-top:1px solid #eee;
+    padding: 5px;
+}
+.features__card{
+    padding-left: 0;
+    list-style-type: none;
+    font-size: var(--font-size);
+    color: #666;
+    margin:  0 0 8px 0;
+}
+.list__card{
+    padding: 2px 0;
+}
+.btn__card{
+    outline: 0;
+    border: 0;
+    background-color:lightslategray;
+    color: white;
+    padding: 3px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size:1.5rem;
+}
+.btn__card:hover{
+    background: #5a6268;
+}
+/* modifier */
+.card--popular{
+    border-color: #ffc107;
+    background: #fff8e1;
+    box-shadow: 0 4px 12px rgba(255, 193, 7, 0.2);
+    position: relative;
+}
+.card--popular::before{
+    content: ' ';
+    position: absolute;
+    top: -1px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid #ffc107;
+}
+.card--popular .badge__card{
+    background: blue;
+}
+.card--popular .price__card{
+    color:#ffc107;
+}
+.btn__card--primary{
+    background: #ffc107;
+}
+.btn__card--primary:hover{
+    background: #e0a800;
+
+}
+
+
